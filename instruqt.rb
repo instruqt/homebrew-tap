@@ -1,26 +1,26 @@
 class Instruqt < Formula
     desc "Instruqt CLI"
     homepage "https://instruqt.com"
-    version "2475-ded916b"
+    version "2479-bd075bb"
 
     if OS.mac? && Hardware::CPU.intel?
-        url "https://github.com/instruqt/cli/releases/download/2475-ded916b/instruqt-darwin-amd64.zip"
-        sha256 "0628ebbdd74cad636b83e3a28d31043a888aeb922fcff69b52b2f312154641a2"
+        url "https://github.com/instruqt/cli/releases/download/2479-bd075bb/instruqt-darwin-amd64.zip"
+        sha256 "d9f97ec1d1c284caf5954f8def036082c94eab56bf065e64afc8b4725c6fcea4"
     end
 
     if OS.mac? && Hardware::CPU.arm?
-        url "https://github.com/instruqt/cli/releases/download/2475-ded916b/instruqt-darwin-arm64.zip"
-        sha256 "df9de79e9dd72771aed5df775a3cc1d78c8c86687e12006886e3bb944ae01600"
+        url "https://github.com/instruqt/cli/releases/download/2479-bd075bb/instruqt-darwin-arm64.zip"
+        sha256 "442298ae2ecdfb3c49f878afa51e4402f30c089f33cf53ee8585f8f43dce35ea"
     end
 
     if OS.linux? && Hardware::CPU.intel?
-        url "https://github.com/instruqt/cli/releases/download/2475-ded916b/instruqt-linux-amd64.zip"
-        sha256 "07d6ec8620ea262c00719eb1ba68bbf242ca2153a4ea2cdcaec046748ae4c58a"
+        url "https://github.com/instruqt/cli/releases/download/2479-bd075bb/instruqt-linux-amd64.zip"
+        sha256 "3a67871c90da74b34a756d020ef7989d3e4a1a0b6fb0831fe7f7f12a1f87c6d1"
     end
 
     if OS.linux? && Hardware::CPU.arm?
-        url "https://github.com/instruqt/cli/releases/download/2475-ded916b/instruqt-linux-arm64.zip"
-        sha256 "2f82635a7fcaa6e452bd55a20549dcc42933360af630bef1c64a4e51de722fbf"
+        url "https://github.com/instruqt/cli/releases/download/2479-bd075bb/instruqt-linux-arm64.zip"
+        sha256 "67862e5a57a91e32f905896dba6edbe053bade62142a4e08e01e1d0330cdaeee"
     end
 
     def install
